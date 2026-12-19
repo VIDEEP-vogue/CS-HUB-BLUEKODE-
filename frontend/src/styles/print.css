@@ -1,0 +1,15 @@
+@media print {
+  .topbar,
+  .nav-links,
+  .btn {
+    display: none !important;
+  }
+
+  body,
+  .page-container,
+  .card {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+  }
+}

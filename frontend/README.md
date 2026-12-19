@@ -1,16 +1,24 @@
-# React + Vite
+# CS:house-hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Full-stack web application for tracking inter-house standings (**Prithvi**, **Vaayu**, **Agni**, **Aakash**) and school sports/cultural archives.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Backend:** FastAPI, Uvicorn, PyJWT, SQLite (WAL mode)
+- **Frontend:** React 18, Vite, React Router
+- **Database:** SQLite (`database/schema.sql`, `database/seed.sql`)
 
-## React Compiler
+## Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Create a `.env` file in the project root from `.env.example` and set a real `JWT_SECRET_KEY`.
+2. Ensure Python dependencies are installed in `backend/.venv` and Node packages are installed in `frontend/`.
 
-## Expanding the Oxlint configuration
+## Running the App
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Run the backend and frontend in two separate terminals:
+
+### 1. Backend (Port 8000)
+
+```powershell
+cd backend
+.\.venv\Scripts\python.exe -m uvicorn main:app --reload --port 8000
